@@ -1,12 +1,12 @@
 # Doç. Dr. Ceyhun Aksoylu
 
 **Konya Teknik Üniversitesi (KTÜN)** · İnşaat Mühendisliği Bölümü  
-*Yapı & Deprem Mühendisliği | Ders Notları | Mühendislik Hesap Araçları*
+*Yapı & Deprem Mühendisliği | Mühendislik Hesap Araçları*
 
 ---
 
-### 📚 Bu GitHub Hesabında Neler Var?
-- **[ders-notlari](https://github.com/aksoyluceyhun88-png/ders-notlari):** Lisans ve lisansüstü ders notları, örnek çözümler ve uygulama dosyaları.
+### 🎯 Odak Alanları
+- **Yapı & Deprem Mühendisliği:** Lisans ve lisansüstü düzeyde araştırma, yapısal analiz ve mühendislik çalışmaları.
 - **Mühendislik & Hesap Araçları:** Yapı mekaniği, deprem mühendisliği ve veri analizi için açık kaynak Python/web uygulamaları.
 - **Yıldızlı Kaynaklar (Stars):** Derslerde ve mühendislik projelerinde aktif olarak faydalandığım açık kaynak araçlar.
 
